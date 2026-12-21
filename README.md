@@ -133,7 +133,7 @@ flowchart LR
 
 <div align="center">
 
-Formado em Desenvolvimento de Sistemas (SESI/SENAI) · cursando Eng. de Software (SENAI Fatesg)
+Formado em Desenvolvimento de Sistemas (SESI/SENAI) · cursando Engenharia de Software (SENAI Fatesg)
 
 **Aberto a oportunidades Júnior/Pleno remotas e a projetos freelance de sites e lojas virtuais.**
 
