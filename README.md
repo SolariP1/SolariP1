@@ -74,10 +74,11 @@ Log e healthcheck antes de feature nova: primeiro eu enxergo, depois eu expando.
 </div>
 04 — Atividade
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SolariP1&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%20meses" width="100%" alt="Gráfico de atividade" />
-<img src="https://github-readme-stats.vercel.app/api?username=SolariP1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&custom_title=GitHub%20em%20n%C3%BAmeros" height="165" alt="Estatísticas do GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SolariP1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&custom_title=Linguagens" height="165" alt="Linguagens mais usadas" />
-<br/>
+<img src="./assets/stats.svg" alt="Panorama de contribuições" width="440" />
+<img src="./assets/langs.svg" alt="Linguagens mais usadas" width="440" />
+<br/><br/>
+<img src="https://streak-stats.demolab.com?user=SolariP1&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=EC4899&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de commits" width="90%" />
+<br/><br/>
 <img src="https://raw.githubusercontent.com/SolariP1/SolariP1/output/snake.svg" width="100%" alt="Grade de contribuições" />
 </div>
 
